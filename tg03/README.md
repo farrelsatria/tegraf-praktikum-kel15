@@ -10,7 +10,7 @@
 
 The Knight's Tour adalah permasalahan menggerakkan sebuah bidak kuda pada papan catur 8 x 8 sehingga kuda mengunjungi seluruh 64 kotak tepat satu kali, dengan hanya memakai gerakan kuda (berbentuk huruf L: dua kotak lurus lalu satu kotak menyamping).
 
-![](/img/the-knights-tour.jpeg)
+![](/tg03/img/the-knights-tour.jpeg)
 
 ### Model Graf
 
@@ -113,9 +113,9 @@ Ikuti langkah-langkah berikut untuk menjalankan program python penyelesaian perm
 
 |Mode|Algoritma|Hasil|
 |-|-|-|
-|Open Tour|Warnsdorff + Backtracking|![](/img/open-1.jpeg)|
-|Open Tour|Backtracking|![](/img/open-2.jpeg)|
-|Closed Tour|Warnsdorff + Backtracking|![](/img/closed-1.jpeg)|
-|Closed Tour|Backtracking|![](/img/closed-2.jpeg)|
+|Open Tour|Warnsdorff + Backtracking|![](/tg03/img/open-1.jpeg)|
+|Open Tour|Backtracking|![](/tg03/img/open-2.jpeg)|
+|Closed Tour|Warnsdorff + Backtracking|![](/tg03/img/closed-1.jpeg)|
+|Closed Tour|Backtracking|![](/tg03/img/closed-2.jpeg)|
 
 Pada backtracking biasa, langkah dicoba berdasarkan urutan tetap tanpa heuristik Warnsdorff untuk memprioritaskan kotak yang memiliki pilihan langkah paling sedikit. Akibatnya, pencarian dapat menjelajahi sangat banyak kemungkinan. Pada program ini, pencarian dihentikan setelah mencapai batas 500.000 backtrack dan hanya dilakukan satu kali percobaan. Karena itu, hasil “tidak ditemukan” berarti pencarian berhenti sebelum menemukan rute, bukan berarti rute tersebut tidak ada. Pada closed tour, syarat tambahan bahwa kotak terakhir harus terhubung ke kotak awal membuat pencariannya lebih ketat.

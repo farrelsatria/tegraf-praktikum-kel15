@@ -12,13 +12,13 @@ Largest monotonically increasing subsequence (LIS) adalah deret bagian terpanjan
 * Subsequence, elemennya diambil dari deret asli dengan urutan posisi yang sama, tapi boleh loncat (tidak harus bersebelahan).
 * Monotonically increasing, nilainya naik terus dari kiri ke kanan.
 
-![](/img/contoh-lis.png)
+![](/tg02/img/contoh-lis.png)
 
 Pada PPT TG02 halaman 3, diberikan contoh deret bilangan `4, 1, 13, 7, 0, 2, 8, 11, 3`. Dari deret bilangan tersebut, terbentuk sebuah tree yang setiap path dari root ke node mana pun adalah satu increasing subsequence.
 
 Misal `1, 7, 8, 11`. Subsequence tersebut terbentuk berdasarkan dua syarat yakni diambil dari deret asli dengan urutan posisi yang sama (boleh loncat) dan nilainya naik terus dari kiri ke kanan. Jadi jika angka pertama dari subsequence adalah 1, maka nilai selanjutnya haruslah angka yang posisi aslinya (pada deret asli) berada di sebelah kanan dari angka 1 dan lebih besar dari angka 1.
 
-![](/img/tugas.png)
+![](/tg02/img/tugas.png)
 
 Sehingga kali ini, akan dibuat program untuk menyelesaikan permasalahan "Largest monotonically increasing subsequence" (LIS). 
 
